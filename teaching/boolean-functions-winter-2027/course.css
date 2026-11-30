@@ -1,0 +1,37 @@
+body {
+  margin: 1rem 0.75rem 3rem;
+  color: #111;
+  background: white;
+  font-family: "Times New Roman", Times, serif;
+}
+main { width: fit-content; max-width: 100%; }
+/* Only the title group sets the column’s preferred width. */
+main > :not(hgroup) { contain: inline-size; }
+h1 { margin-bottom: 0.15em; font-size: 2rem; }
+.subtitle { margin: 0 0 1rem; font-size: 1.5rem; font-style: italic; }
+h2 { margin: 1.35em 0 0.5em; font-size: 1.625rem; }
+p { line-height: 1.4; }
+#resources > ul { list-style: none; padding-inline-start: 0; }
+#resources cite { font-style: normal; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #494e52;
+  font-family: -apple-system, ".SFNSText-Regular", "Roboto", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.45;
+}
+th, td { padding: 0.65rem 0.85rem; text-align: left; vertical-align: baseline; }
+thead { background: #eff5f7; border-top: 2px solid #52adc8; border-bottom: 1px solid #c4d4da; }
+thead th { color: #43535a; font-size: 0.875rem; }
+tbody tr { border-bottom: 1px solid #dde3e5; }
+tbody th, time { color: #5d6970; font-variant-numeric: tabular-nums; }
+tbody th { font-weight: normal; width: 5rem; }
+tbody td:nth-child(2) { width: 8rem; }
+time { white-space: nowrap; }
+.new-month { border-top: 2px solid #cad5da; }
+
+@media (max-width: 36rem) {
+  th, td { padding: 0.55rem 0.3rem; }
+  tbody th, tbody td:nth-child(2) { width: auto; }
+}
