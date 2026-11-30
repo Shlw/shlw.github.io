@@ -21,7 +21,7 @@ Robin Kothari, Tony Metger, Ryan O'Donnell, Noah Shutty, <b>Kewen Wu</b><br>
 
 <b>Improved lower bounds for decomposable randomized encoding</b><br>
 Justin Holmgren, <b>Kewen Wu</b><br>
-Innovations in Theoretical Computer Science Conference (ITCS), 2027</i>.<br>
+<i>Innovations in Theoretical Computer Science Conference (ITCS), 2027</i>.<br>
 [arXiv](https://arxiv.org/abs/2609.18020) &nbsp;&nbsp;&nbsp;&nbsp; [ITCS]()
 
 <b>$\mathsf{QAC}^0$ Contains $\mathsf{TC}^0$ (with Many Copies of the Input)</b><br>
