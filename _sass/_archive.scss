@@ -27,17 +27,12 @@
   }
 }
 
-#main.wide-archive {
-  max-width: 1500px;
-
-  @include breakpoint($large) {
-    > .sidebar { width: 150px; }
-    > .archive {
-      width: calc(100% - 176px);
-      padding-left: 0;
-
-      > ul { padding-left: 1.25em; }
-    }
+@include breakpoint($large) {
+  .wide-archive > .archive {
+    // Borrow the outer right margin, keeping #main's 1em of edge padding.
+    --right-extension: clamp(0px, calc(50vw - 50% - 1em), 220px);
+    width: calc(#{span(10 of 12 last)} + var(--right-extension));
+    margin-right: calc(0px - var(--right-extension));
   }
 }
 
