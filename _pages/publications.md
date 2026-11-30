@@ -21,7 +21,8 @@ Robin Kothari, Tony Metger, Ryan O'Donnell, Noah Shutty, <b>Kewen Wu</b><br>
 
 <b>Improved lower bounds for decomposable randomized encoding</b><br>
 Justin Holmgren, <b>Kewen Wu</b><br>
-[arXiv](https://arxiv.org/abs/2609.18020) &nbsp;&nbsp;&nbsp;&nbsp;
+Innovations in Theoretical Computer Science Conference (ITCS), 2027</i>.<br>
+[arXiv](https://arxiv.org/abs/2609.18020) &nbsp;&nbsp;&nbsp;&nbsp; [ITCS]()
 
 <b>$\mathsf{QAC}^0$ Contains $\mathsf{TC}^0$ (with Many Copies of the Input)</b><br>
 Daniel Grier, Jackson Morris, <b>Kewen Wu</b><br>
@@ -49,7 +50,8 @@ Venkatesan Guruswami, Xuandi Ren, <b>Kewen Wu</b><br>
 [arXiv](https://arxiv.org/abs/2507.01192)<br>
 Merged as <b>On Inapproximability of Reconfiguration Problems: PSPACE-Hardness and some Tight NP-Hardness Results</b><br>
 Venkatesan Guruswami, Karthik C. S., Pasin Manurangsi, Xuandi Ren, <b>Kewen Wu</b><br>
-[arXiv](https://arxiv.org/abs/2312.17140) &nbsp;&nbsp;&nbsp;&nbsp;
+Transactions on Computation Theory, 2026<br>
+[arXiv](https://arxiv.org/abs/2312.17140) &nbsp;&nbsp;&nbsp;&nbsp; [TOCT]()
 
 <b>(Sub)Exponential Quantum Speedup for Optimization</b><br>
 Jiaqi Leng, <b>Kewen Wu</b>, Xiaodi Wu, Yufan Zheng<br>
