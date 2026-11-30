@@ -40,9 +40,9 @@ author_profile: true
 
 ## Teaching
 
-* Instructor of [*Analysis of Boolean Functions*]({{ '/teaching/boolean-functions-winter-2027/' | relative_url }})  <span style="float:right;">Caltech, Winter 2027</span>
-* TA of [*Discrete Mathematics and Probability Theory*](https://www.eecs70.org/)  <span style="float:right;">University of California, Berkeley, Spring 2024</span>
-* TA of [*Pseudorandomness*](https://www.avishaytal.org/pseudorandomness)  <span style="float:right;">University of California, Berkeley, Fall 2021</span>
+* Instructor of [*CS 153: Current Topics in Theoretical Computer Science (Analysis of Boolean Functions)*]({{ '/teaching/boolean-functions-winter-2027/' | relative_url }})  <span style="float:right;">Caltech, Winter 2026-2027</span>
+* TA of [*Discrete Mathematics and Probability Theory*](https://www.eecs70.org/)  <span style="float:right;">UC Berkeley, Spring 2024</span>
+* TA of [*Pseudorandomness*](https://www.avishaytal.org/pseudorandomness)  <span style="float:right;">UC Berkeley, Fall 2021</span>
 * TA of *Fundamentals of Cryptography*  <span style="float:right;">Peking University, Fall 2019</span>
 * TA of *Randomized Algorithms*  <span style="float:right;">Peking University, Spring 2019</span>
 * TA of *Algorithm Design and Analysis (Honor Track)*  <span style="float:right;">Peking University, Spring 2019</span>
