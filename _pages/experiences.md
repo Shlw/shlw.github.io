@@ -41,7 +41,7 @@ wide: true
 
 ## Teaching
 
-* Instructor of [*CS 153: Current Topics in Theoretical Computer Science (Analysis of Boolean Functions)*]({{ '/teaching/boolean-functions-winter-2027/' | relative_url }})  <span class="teaching-term">Caltech, Winter 2026-2027</span>
+* [*CS 153: Current Topics in Theoretical Computer Science (Analysis of Boolean Functions)*]({{ '/teaching/boolean-functions-winter-2027/' | relative_url }})  <span class="teaching-term">Caltech, Winter 2026-2027</span>
 * TA of [*Discrete Mathematics and Probability Theory*](https://www.eecs70.org/)  <span class="teaching-term">UC Berkeley, Spring 2024</span>
 * TA of [*Pseudorandomness*](https://www.avishaytal.org/pseudorandomness)  <span class="teaching-term">UC Berkeley, Fall 2021</span>
 * TA of *Fundamentals of Cryptography*  <span class="teaching-term">Peking University, Fall 2019</span>
