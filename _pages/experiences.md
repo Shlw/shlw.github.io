@@ -3,6 +3,7 @@ layout: archive
 title: "Experiences"
 permalink: /experiences/
 author_profile: true
+wide: true
 ---
 
 ## Education
@@ -29,7 +30,7 @@ author_profile: true
     * Student Researcher on quantum computing hosted by [Robin Kothari](https://www.robinkothari.com/)
 
 * <b>NTT Research, Sunnyvale</b><span style="float:right;"> Aug 2022 - Dec 2022 </span>
-    * Intern on (theoretical) cryptography hosted by [Justin Holmgren](http://justinholmgren.com/)
+    * Intern on (theoretical) cryptography hosted by [Justin Holmgren](https://scholar.google.com/citations?hl=en&user=wpGwNUMAAAAJ&view_op=list_works&sortby=pubdate)
 
 * <b>Google Research, Mountain View</b><span style="float:right;"> Jun 2022 - Aug 2022 </span>
     * Student Researcher on differential privacy hosted by [Pritish Kamath](https://pritishkamath.github.io/)
@@ -40,10 +41,10 @@ author_profile: true
 
 ## Teaching
 
-* Instructor of [*CS 153: Current Topics in Theoretical Computer Science (Analysis of Boolean Functions)*]({{ '/teaching/boolean-functions-winter-2027/' | relative_url }})  <span style="float:right;">Caltech, Winter 2026-2027</span>
-* TA of [*Discrete Mathematics and Probability Theory*](https://www.eecs70.org/)  <span style="float:right;">UC Berkeley, Spring 2024</span>
-* TA of [*Pseudorandomness*](https://www.avishaytal.org/pseudorandomness)  <span style="float:right;">UC Berkeley, Fall 2021</span>
-* TA of *Fundamentals of Cryptography*  <span style="float:right;">Peking University, Fall 2019</span>
-* TA of *Randomized Algorithms*  <span style="float:right;">Peking University, Spring 2019</span>
-* TA of *Algorithm Design and Analysis (Honor Track)*  <span style="float:right;">Peking University, Spring 2019</span>
+* Instructor of [*CS 153: Current Topics in Theoretical Computer Science (Analysis of Boolean Functions)*]({{ '/teaching/boolean-functions-winter-2027/' | relative_url }})  <span class="teaching-term">Caltech, Winter 2026-2027</span>
+* TA of [*Discrete Mathematics and Probability Theory*](https://www.eecs70.org/)  <span class="teaching-term">UC Berkeley, Spring 2024</span>
+* TA of [*Pseudorandomness*](https://www.avishaytal.org/pseudorandomness)  <span class="teaching-term">UC Berkeley, Fall 2021</span>
+* TA of *Fundamentals of Cryptography*  <span class="teaching-term">Peking University, Fall 2019</span>
+* TA of *Randomized Algorithms*  <span class="teaching-term">Peking University, Spring 2019</span>
+* TA of *Algorithm Design and Analysis (Honor Track)*  <span class="teaching-term">Peking University, Spring 2019</span>
 

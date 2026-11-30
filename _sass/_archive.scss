@@ -27,6 +27,31 @@
   }
 }
 
+#main.wide-archive {
+  max-width: 1500px;
+
+  @include breakpoint($large) {
+    > .sidebar { width: 150px; }
+    > .archive {
+      width: calc(100% - 176px);
+      padding-left: 0;
+
+      > ul { padding-left: 1.25em; }
+    }
+  }
+}
+
+#teaching + ul > li { display: flow-root list-item; }
+
+.teaching-term {
+  display: block;
+
+  @include breakpoint($small) {
+    float: right;
+    margin-left: 0.75em;
+  }
+}
+
 .archive__subtitle {
   margin: 1.414em 0 0;
   padding-bottom: 0.5em;
