@@ -9,14 +9,17 @@ author_profile: true
 
 <b>The Robustness of $\mathsf{QAC}^0$</b><br>
 Daniel Grier, Jackson Morris, <b>Kewen Wu</b><br>
+<i>Quantum Information Processing (QIP), 2027</i>. Parallel talk, merged with [this paper](https://arxiv.org/abs/2601.03243)<br>
 [arXiv](https://arxiv.org/abs/2610.02154) &nbsp;&nbsp;&nbsp;&nbsp;
 
 <b>Exponential quantum advantages for decoded quantum interferometry in the streaming setting</b><br>
 <b>Kewen Wu</b>, Guangxu Yang<br>
+<i>Quantum Information Processing (QIP), 2027</i>. Parallel talk, merged with [this paper](https://arxiv.org/abs/2610.03645)<br>
 [arXiv](https://arxiv.org/abs/2610.01902) &nbsp;&nbsp;&nbsp;&nbsp;
 
 <b>Exponential quantum speedup for $\mathbb{F}_3^n$-Subset-Sum? Or, rigorous classical algorithms for Binary-Error LWE</b><br>
 Robin Kothari, Tony Metger, Ryan O'Donnell, Noah Shutty, <b>Kewen Wu</b><br>
+<i>Quantum Information Processing (QIP), 2027</i>. Parallel talk<br>
 [arXiv](https://arxiv.org/abs/2609.40321) &nbsp;&nbsp;&nbsp;&nbsp;
 
 <b>Improved lower bounds for decomposable randomized encoding</b><br>
@@ -27,7 +30,8 @@ Justin Holmgren, <b>Kewen Wu</b><br>
 <b>$\mathsf{QAC}^0$ Contains $\mathsf{TC}^0$ (with Many Copies of the Input)</b><br>
 Daniel Grier, Jackson Morris, <b>Kewen Wu</b><br>
 <i>Symposium on Foundations of Computer Science (FOCS), 2026</i>.<br>
-[arXiv](https://arxiv.org/abs/2601.03243v1) &nbsp;&nbsp;&nbsp;&nbsp; [FOCS]()
+<i>Quantum Information Processing (QIP), 2027</i>. Parallel talk, merged with [this paper](https://arxiv.org/abs/2610.02154)<br>
+[arXiv](https://arxiv.org/abs/2601.03243) &nbsp;&nbsp;&nbsp;&nbsp; [FOCS]()
 
 <b>Symmetric Distributions from Shallow Circuits</b><br>
 Daniel Kane, Anthony Ostuni, <b>Kewen Wu</b><br>
@@ -51,7 +55,7 @@ Venkatesan Guruswami, Xuandi Ren, <b>Kewen Wu</b><br>
 Merged as <b>On Inapproximability of Reconfiguration Problems: PSPACE-Hardness and some Tight NP-Hardness Results</b><br>
 Venkatesan Guruswami, Karthik C. S., Pasin Manurangsi, Xuandi Ren, <b>Kewen Wu</b><br>
 Transactions on Computation Theory, 2026<br>
-[arXiv](https://arxiv.org/abs/2312.17140) &nbsp;&nbsp;&nbsp;&nbsp; [TOCT]()
+[arXiv](https://arxiv.org/abs/2312.17140) &nbsp;&nbsp;&nbsp;&nbsp; [TOCT](https://dl.acm.org/doi/10.1145/3872960)
 
 <b>(Sub)Exponential Quantum Speedup for Optimization</b><br>
 Jiaqi Leng, <b>Kewen Wu</b>, Xiaodi Wu, Yufan Zheng<br>
